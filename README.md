@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Filip Handjiski 👋
 
-<!--
-**filiphandjiski/filiphandjiski** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+MS Business Analytics student at **Boston University Questrom** with experience as a data analyst. I turn data into business decisions using Python, SQL and Tableau.
 
-Here are some ideas to get you started:
+🔭 Seeking **Summer 2027** internships in analytics, finance and consulting
+📍 Boston, MA
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured Project
+**[Customer Churn Prediction & Revenue-at-Risk Analysis](https://github.com/filiphandjiski/customer-churn-revenue-analysis)**
+Logistic regression model (79.6% accuracy, AUC 0.837) identifying $525K in annual revenue at risk, with retention recommendations projected to save ~$33K/year.
+
+## Skills
+**Languages:** Python (pandas, scikit-learn, matplotlib), SQL, R
+**Tools:** Tableau, Excel (Power Query, Pivot Tables), Google Colab
+**Methods:** Predictive modeling, data cleaning, EDA, KPI dashboards
+
+## Connect
+[LinkedIn](https://www.linkedin.com/in/filip-handjiski/) · filiph@bu.edu
