@@ -1,6 +1,6 @@
 # Hi, I'm Filip Handjiski 👋
 
-MS Business Analytics student at **Boston University Questrom** with experience as a data analyst. I turn data into business decisions using Python, SQL and Tableau.
+MS in Business Analytics student at **Boston University Questrom** with experience as a data analyst. I turn data into business decisions using Python, SQL and Tableau. Passionate about leveraging data to deliver value for business decisions
 
 🔭 Seeking **Summer 2027** internships in analytics, finance and consulting
 📍 Boston, MA
