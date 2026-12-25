@@ -1,63 +1,53 @@
 # Hi, I'm Filip Handjiski 👋
 
-**MS in Business Analytics @ Boston University Questrom** | Data Analyst | Python · SQL · Tableau
+**MS in Business Analytics candidate at Boston University, Questrom School of Business** · Data analyst turning messy data into business decisions with Python, SQL and machine learning.
 
-🔭 Seeking **Summer 2027 internships** in analytics, finance and consulting  📍 Boston, MA
-
----
-
-## About Me
-
-I'm a Master of Business Analytics student at Boston University, passionate about using data to deliver value and drive better business decisions. Coming from an international background, with work experience in the U.S., Serbia and North Macedonia, I bring a distinct perspective to data storytelling: I focus on real-world relevance and on turning analysis into clear, actionable recommendations. I adapt quickly, thrive in challenging environments, and am looking for opportunities to help teams make better decisions with data. I'd love to connect and hear about the work your team is doing.
+📍 Boston, MA · 📧 filiph@bu.edu · 💼 [LinkedIn](https://www.linkedin.com/in/filip-handjiski/)
 
 ---
 
-## Featured Projects
-
-| Project | What I did | Results |
-|---|---|---|
-| [**Customer Churn Prediction & Revenue-at-Risk Analysis**](https://github.com/filiphandjiski/customer-churn-revenue-analysis) | Built a logistic regression model in Python (scikit-learn) to predict churn for 7,043 telecom customers and quantify revenue at risk | **79.6% accuracy, AUC 0.837**; identified **$525K** in annual revenue at risk; retention strategy projected to save **~$33K/year** |
-| [**FDA Recall & Enforcement Analysis**](https://github.com/filiphandjiski/fda-recall-compliance-analysis) | Cleaned and joined **280K FDA records** at the facility level to test whether enforcement targets the most dangerous safety problems (team project) | Found Class I recall share nearly **doubled (10.4% → 19.6%)** while enforcement lagged; proposed a recall-based early-warning system for inspections |
-
----
-
-## Core Competencies
-
-**Technical Skills**
-
-| Area | Skills |
-|---|---|
-| **Programming** | Python (pandas, NumPy, scikit-learn, Matplotlib), SQL, R |
-| **Analytics & Modeling** | Predictive modeling, logistic regression, exploratory data analysis, forecasting, KPI design |
-| **Data Preparation** | Data cleaning, data integration and joins, feature engineering, outlier handling |
-| **Visualization & BI** | Tableau dashboards, Matplotlib, Excel (Pivot Tables, Power Query, Solver) |
-| **Tools** | Google Colab, Jupyter, GitHub, Microsoft Excel |
-
-**Professional Skills**
-
-- **Data storytelling:** translating analysis into clear insights and recommendations for non-technical audiences
-- **Business acumen:** connecting data to revenue, risk and operational decisions
-- **Adaptability:** learning quickly and thriving in new, challenging environments
-- **Cross-cultural collaboration:** working effectively in international and multicultural teams
-- **Communication & teamwork:** presenting findings and collaborating across team projects
+## 🔭 About Me
+- 🎓 MS Business Analytics, Boston University (expected January 2028) · BS Business Analytics, Grand Canyon University (GPA 3.94)
+- 💼 Former Data Analyst at Grand Canyon Education; analytics roles in Skopje and Belgrade
+- 🧠 Focus areas: supervised machine learning, predictive modeling, data cleaning at scale, and dashboarding
+- 🌍 Languages: English, Macedonian, Serbian
 
 ---
 
-## Experience Snapshot
+## 🚀 Featured Projects
 
-- **Data Analyst, Grand Canyon Education** (2025–2026): built Tableau KPI dashboards and automated Excel reporting, improving efficiency by ~30%
-- **Data Analytics Intern, iVote Foundation** (2025): validated 100 organizational reports with Python and streamlined workflows, cutting processing time by ~25%
-- **Business Analyst, Novos LLC** (2024): analyzed 5,000 transaction records in Python and Excel, reducing reporting turnaround by ~20%
+### 🥫 [Ultra-Processed Food Classifier](https://github.com/filiphandjiski/ultra-processed-food-classifier)
+Predicts whether a U.S. grocery product is ultra-processed using only the Nutrition Facts panel and front-of-package claims.
+- Engineered 18 features for **372K products** from the Open Food Facts database, excluding ingredient data to prevent target leakage
+- Built a **Random Forest** after tuning cost-complexity-pruned decision trees, reaching **0.922 test ROC AUC**
+- Cost-tuned threshold catches **98.3%** of ultra-processed products at **39% lower error cost**; can classify **491K** products that have no processing label
+
+`Python` `scikit-learn` `pandas` `Random Forest` `Feature Engineering` `Cross-Validation`
+
+### 📉 [Customer Churn Prediction & Revenue-at-Risk Analysis](https://github.com/filiphandjiski/customer-churn-revenue-analysis)
+Predicts telecom customer churn and quantifies the revenue at stake.
+- Logistic regression on **7,043 customers** with **79.6% accuracy (AUC 0.837)**; key drivers are contract length, internet service and payment method
+- Quantified **$525K** in annual revenue at risk and modeled a contract-conversion scenario saving **$33K per year**
+
+`Python` `scikit-learn` `Logistic Regression` `Business Analytics`
 
 ---
 
-## Education
+## 🛠️ Tech Stack
 
-- **MS in Business Analytics**, Boston University Questrom School of Business (expected January 2028)
-- **BS in Business Analytics**, Grand Canyon University (2026), GPA 3.94
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?logo=postgresql&logoColor=white)
+![R](https://img.shields.io/badge/R-276DC3?logo=r&logoColor=white)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?logo=tableau&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?logo=microsoftexcel&logoColor=white)
+![Google Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?logo=googlecolab&logoColor=white)
+![Git](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)
+
+**Skills:** Predictive Modeling · Supervised Machine Learning (Logistic Regression, Decision Trees, Random Forest) · Feature Engineering · Exploratory Data Analysis · KPI Design · Data Visualization
 
 ---
 
-## Connect
-
-[LinkedIn](https://www.linkedin.com/in/filip-handjiski) · [filiph@bu.edu](mailto:filiph@bu.edu)
+## 📫 Let's Connect
+Open to **Summer 2027 data science and analytics internships**. Reach me on [LinkedIn](https://www.linkedin.com/in/filip-handjiski/) or at filiph@bu.edu.
